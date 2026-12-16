@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "小卡的菜谱",
+  "short_name": "小卡的菜谱",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff6fb",
+  "theme_color": "#fff6fb",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
